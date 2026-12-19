@@ -2,52 +2,52 @@
 
 /* =========================================================
    LAS RELIQUIAS DE QIN SHI HUANG · tablilla por Hana Park
-   Misma estructura que El eco del imperio (clases imp-)
+   Misma estructura que El eco del imperio (clases qin-)
    ========================================================= */
-.imp-tablilla {
-  --imp-jade: #244c43;
-  --imp-jade-cl: #8fb3a4;
-  --imp-cobre: #713c32;
-  --imp-cobre-cl: #b8644f;
-  --imp-perg: #e2d5b6;
-  --imp-texto: #d8cdb5;
-  --imp-texto2: #a39579;
-  --imp-linea: #536b60;
-  --imp-fondo1: #151b18;
-  --imp-fondo2: #1d2723;
-  --imp-img: url('https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/mision-qin@main/fondo-reliquias.jpg');
+.qin-tablilla {
+  --qin-jade: #244c43;
+  --qin-jade-cl: #8fb3a4;
+  --qin-cobre: #713c32;
+  --qin-cobre-cl: #b8644f;
+  --qin-perg: #e2d5b6;
+  --qin-texto: #d8cdb5;
+  --qin-texto2: #a39579;
+  --qin-linea: #536b60;
+  --qin-fondo1: #151b18;
+  --qin-fondo2: #1d2723;
+  --qin-img: url('https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/mision-qin@main/fondo-reliquias.jpg');
 
   max-width: 560px;
   overflow-anchor: none;
   margin: 20px auto;
   position: relative;
   font-family: 'Source Sans 3', sans-serif !important;
-  color: var(--imp-texto);
+  color: var(--qin-texto);
   background:
     radial-gradient(ellipse at 50% 0%, rgba(36,76,67,.28) 0%, transparent 60%),
     radial-gradient(ellipse at 50% 100%, rgba(113,60,50,.22) 0%, transparent 55%),
     linear-gradient(180deg, rgba(21,27,24,.30) 0%, rgba(21,27,24,.58) 38%, rgba(21,27,24,.80) 100%),
-    var(--imp-img) center top / cover no-repeat,
-    var(--imp-fondo1);
-  border: 1px solid var(--imp-linea);
+    var(--qin-img) center top / cover no-repeat,
+    var(--qin-fondo1);
+  border: 1px solid var(--qin-linea);
   box-shadow:
-    0 0 0 5px var(--imp-fondo2),
-    0 0 0 6px var(--imp-jade),
-    0 0 0 9px var(--imp-fondo1),
-    0 0 0 10px var(--imp-cobre),
+    0 0 0 5px var(--qin-fondo2),
+    0 0 0 6px var(--qin-jade),
+    0 0 0 9px var(--qin-fondo1),
+    0 0 0 10px var(--qin-cobre),
     0 12px 32px rgba(0,0,0,.55);
   padding: 40px 40px 32px;
   box-sizing: border-box;
 }
 
 /* esquinas en greca (leiwen): una L con un cuadrito adentro, en las 4 esquinas */
-.imp-tablilla::before {
+.qin-tablilla::before {
   content: "";
   position: absolute;
   inset: 9px;
   pointer-events: none;
   z-index: 2;
-  --c: var(--imp-cobre-cl);
+  --c: var(--qin-cobre-cl);
   background:
     /* arriba izq */
     linear-gradient(var(--c),var(--c)) left 0 top 0 / 24px 2px,
@@ -74,7 +74,7 @@
 }
 
 /* subtítulo como sello rojo */
-.imp-subtitulo {
+.qin-subtitulo {
   display: table;
   margin: 0 auto 10px;
   font-family: 'Cinzel', serif;
@@ -82,61 +82,61 @@
   font-weight: 700;
   letter-spacing: 4px;
   text-transform: uppercase;
-  color: var(--imp-perg);
-  background: var(--imp-cobre);
-  border: 1px solid var(--imp-cobre-cl);
-  outline: 1px solid var(--imp-cobre);
+  color: var(--qin-perg);
+  background: var(--qin-cobre);
+  border: 1px solid var(--qin-cobre-cl);
+  outline: 1px solid var(--qin-cobre);
   outline-offset: 2px;
   padding: 4px 12px 4px 16px;
 }
 
-.imp-titulo {
+.qin-titulo {
   text-align: center;
   font-family: 'Cinzel', serif;
   font-weight: 700;
   font-size: 26px;
   line-height: 1.25;
   letter-spacing: 1.5px;
-  color: var(--imp-perg);
+  color: var(--qin-perg);
   text-shadow: 0 0 14px rgba(143,179,164,.30);
   margin: 4px 0 18px;
 }
 
 /* separador: línea jade, rombo de cobre con aro */
-.imp-separador {
+.qin-separador {
   display: flex;
   align-items: center;
   justify-content: center;
   margin: 20px 0;
 }
-.imp-separador .imp-line {
+.qin-separador .qin-line {
   flex: 1;
   height: 1px;
-  background: linear-gradient(90deg, transparent, var(--imp-linea) 35%, var(--imp-linea) 65%, transparent);
+  background: linear-gradient(90deg, transparent, var(--qin-linea) 35%, var(--qin-linea) 65%, transparent);
 }
-.imp-separador .imp-icono {
+.qin-separador .qin-icono {
   margin: 0 12px;
   width: 22px;
   height: 22px;
   line-height: 20px;
   text-align: center;
   font-size: 10px;
-  color: var(--imp-cobre-cl);
-  border: 1px solid var(--imp-linea);
+  color: var(--qin-cobre-cl);
+  border: 1px solid var(--qin-linea);
   border-radius: 50%;
-  box-shadow: inset 0 0 0 3px var(--imp-fondo1), inset 0 0 0 4px var(--imp-jade);
+  box-shadow: inset 0 0 0 3px var(--qin-fondo1), inset 0 0 0 4px var(--qin-jade);
 }
 
-.imp-cita {
+.qin-cita {
   text-align: center;
   font-family: 'Playfair Display', serif !important;
   font-style: italic;
   font-size: 14px;
   line-height: 1.65;
-  color: var(--imp-texto);
+  color: var(--qin-texto);
   padding: 0 12px;
 }
-.imp-cita-autor {
+.qin-cita-autor {
   display: block;
   margin-top: 10px;
   font-style: normal;
@@ -144,82 +144,82 @@
   font-size: 10.5px;
   letter-spacing: 1.5px;
   text-transform: uppercase;
-  color: var(--imp-jade-cl);
+  color: var(--qin-jade-cl);
 }
 
-.imp-texto {
+.qin-texto {
   font-size: 13.5px;
   line-height: 1.75;
-  color: var(--imp-texto);
+  color: var(--qin-texto);
   text-align: justify;
 }
-.imp-texto p { margin: 0 0 16px; }
-.imp-texto p:last-child { margin-bottom: 0; }
-.imp-texto b, .imp-texto strong { color: var(--imp-perg); font-weight: 600; }
-.imp-texto i, .imp-texto em { color: var(--imp-jade-cl); }
+.qin-texto p { margin: 0 0 16px; }
+.qin-texto p:last-child { margin-bottom: 0; }
+.qin-texto b, .qin-texto strong { color: var(--qin-perg); font-weight: 600; }
+.qin-texto i, .qin-texto em { color: var(--qin-jade-cl); }
 
-.imp-datos {
+.qin-datos {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 8px 12px;
   margin-top: 6px;
 }
-.imp-dato {
+.qin-dato {
   font-family: 'Cinzel', serif;
   font-size: 10.5px;
   letter-spacing: 1.5px;
   text-transform: uppercase;
-  color: var(--imp-texto2);
+  color: var(--qin-texto2);
   background: rgba(36,76,67,.25);
-  border: 1px solid var(--imp-linea);
-  border-left: 3px solid var(--imp-cobre-cl);
+  border: 1px solid var(--qin-linea);
+  border-left: 3px solid var(--qin-cobre-cl);
   padding: 5px 12px;
 }
-.imp-dato b { color: var(--imp-perg); }
+.qin-dato b { color: var(--qin-perg); }
 
-.imp-firma {
+.qin-firma {
   text-align: center;
   margin-top: 4px;
   font-family: 'Cinzel', serif;
   font-size: 10px;
   letter-spacing: 2px;
   text-transform: uppercase;
-  color: var(--imp-texto2);
+  color: var(--qin-texto2);
 }
-.imp-firma a {
-  color: var(--imp-jade-cl);
+.qin-firma a {
+  color: var(--qin-jade-cl);
   text-decoration: none;
-  border-bottom: 1px solid var(--imp-cobre);
+  border-bottom: 1px solid var(--qin-cobre);
 }
-.imp-firma a:hover { color: var(--imp-perg); }
+.qin-firma a:hover { color: var(--qin-perg); }
 
 /* ---------- Arreglos para el foro ---------- */
-.imp-tablilla *, .imp-tablilla *::before, .imp-tablilla *::after { box-sizing: border-box; }
+.qin-tablilla *, .qin-tablilla *::before, .qin-tablilla *::after { box-sizing: border-box; }
 
-.imp-tablilla, .imp-tablilla div, .imp-tablilla span, .imp-tablilla p,
-.imp-tablilla b, .imp-tablilla i, .imp-tablilla strong, .imp-tablilla em,
-.imp-tablilla font, .imp-tablilla li {
+.qin-tablilla, .qin-tablilla div, .qin-tablilla span, .qin-tablilla p,
+.qin-tablilla b, .qin-tablilla i, .qin-tablilla strong, .qin-tablilla em,
+.qin-tablilla font, .qin-tablilla li {
   font-family: 'Source Sans 3', sans-serif !important;
 }
-.imp-tablilla .imp-subtitulo, .imp-tablilla .imp-titulo, .imp-tablilla .imp-cita-autor,
-.imp-tablilla .imp-dato, .imp-tablilla .imp-dato b, .imp-tablilla .imp-firma,
-.imp-tablilla .imp-firma a, .imp-tablilla .imp-tab-label {
+.qin-tablilla .qin-subtitulo, .qin-tablilla .qin-titulo, .qin-tablilla .qin-cita-autor,
+.qin-tablilla .qin-dato, .qin-tablilla .qin-dato b, .qin-tablilla .qin-firma,
+.qin-tablilla .qin-firma a, .qin-tablilla .qin-tab-label {
   font-family: 'Cinzel', serif !important;
 }
-.imp-tablilla .imp-cita { font-family: 'Playfair Display', serif !important; }
-.imp-tablilla .imp-panel, .imp-tablilla .imp-panel * {
+.qin-tablilla .qin-cita { font-family: 'Playfair Display', serif !important; }
+.qin-tablilla .qin-panel, .qin-tablilla .qin-panel * {
   font-size: 13.5px !important;
   line-height: 1.75 !important;
 }
 
 /* el foro convierte cada salto de línea en <br> */
-.imp-tablilla br { display: none; }
-.imp-tablilla .imp-panel br,
-.imp-tablilla .imp-cita br { display: inline; }
+.qin-tablilla br { display: none; }
+.qin-tablilla .qin-panel br,
+.qin-tablilla .qin-cita br { display: inline; }
 
 /* anclas fijas: la página NO baja al tocar una pestaña */
-.imp-ancla {
+.qin-ancla {
   position: fixed;
   top: 0; left: 0;
   width: 0; height: 0;
@@ -227,70 +227,70 @@
 }
 
 /* ================= PESTAÑAS POR PJ ================= */
-.imp-tabs-nav {
+.qin-tabs-nav {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 6px;
   margin: 4px 0 18px;
 }
-.imp-tablilla .imp-tab-label {
+.qin-tablilla .qin-tab-label {
   display: inline-block;
   padding: 6px 13px;
-  border: 1px solid var(--imp-linea);
+  border: 1px solid var(--qin-linea);
   font-size: 10px;
   letter-spacing: 1.5px;
   text-transform: uppercase;
-  color: var(--imp-texto2) !important;
+  color: var(--qin-texto2) !important;
   text-decoration: none !important;
   cursor: pointer;
   transition: color .25s ease, border-color .25s ease, background .25s ease;
 }
-.imp-tablilla .imp-tab-label:hover { color: var(--imp-perg) !important; border-color: var(--imp-jade-cl); }
+.qin-tablilla .qin-tab-label:hover { color: var(--qin-perg) !important; border-color: var(--qin-jade-cl); }
 
 /* pestaña activa (PJ 1 por defecto) */
-.imp-tablilla .imp-l1,
-.imp-a1:target ~ .imp-tabs-nav .imp-l1,
-.imp-a2:target ~ .imp-tabs-nav .imp-l2,
-.imp-a3:target ~ .imp-tabs-nav .imp-l3,
-.imp-a4:target ~ .imp-tabs-nav .imp-l4,
-.imp-a5:target ~ .imp-tabs-nav .imp-l5,
-.imp-a6:target ~ .imp-tabs-nav .imp-l6 {
-  color: var(--imp-perg) !important;
-  background: var(--imp-jade);
-  border-color: var(--imp-jade-cl);
-  box-shadow: inset 0 -2px 0 var(--imp-cobre-cl);
+.qin-tablilla .qin-l1,
+.qin-a1:target ~ .qin-tabs-nav .qin-l1,
+.qin-a2:target ~ .qin-tabs-nav .qin-l2,
+.qin-a3:target ~ .qin-tabs-nav .qin-l3,
+.qin-a4:target ~ .qin-tabs-nav .qin-l4,
+.qin-a5:target ~ .qin-tabs-nav .qin-l5,
+.qin-a6:target ~ .qin-tabs-nav .qin-l6 {
+  color: var(--qin-perg) !important;
+  background: var(--qin-jade);
+  border-color: var(--qin-jade-cl);
+  box-shadow: inset 0 -2px 0 var(--qin-cobre-cl);
 }
-.imp-ancla:target ~ .imp-tabs-nav .imp-l1 {
-  color: var(--imp-texto2) !important;
+.qin-ancla:target ~ .qin-tabs-nav .qin-l1 {
+  color: var(--qin-texto2) !important;
   background: transparent;
-  border-color: var(--imp-linea);
+  border-color: var(--qin-linea);
   box-shadow: none;
 }
-.imp-a1:target ~ .imp-tabs-nav .imp-l1 {
-  color: var(--imp-perg) !important;
-  background: var(--imp-jade);
-  border-color: var(--imp-jade-cl);
-  box-shadow: inset 0 -2px 0 var(--imp-cobre-cl);
+.qin-a1:target ~ .qin-tabs-nav .qin-l1 {
+  color: var(--qin-perg) !important;
+  background: var(--qin-jade);
+  border-color: var(--qin-jade-cl);
+  box-shadow: inset 0 -2px 0 var(--qin-cobre-cl);
 }
 
-.imp-panel {
+.qin-panel {
   display: none;
-  color: var(--imp-texto);
+  color: var(--qin-texto);
   text-align: justify;
-  animation: imp-aparecer .4s ease;
+  animation: qin-aparecer .4s ease;
 }
-.imp-panel.imp-p1 { display: block; }
-.imp-a2:target ~ .imp-paneles .imp-p2,
-.imp-a3:target ~ .imp-paneles .imp-p3,
-.imp-a4:target ~ .imp-paneles .imp-p4,
-.imp-a5:target ~ .imp-paneles .imp-p5,
-.imp-a6:target ~ .imp-paneles .imp-p6 { display: block; }
-.imp-a2:target ~ .imp-paneles .imp-p1,
-.imp-a3:target ~ .imp-paneles .imp-p1,
-.imp-a4:target ~ .imp-paneles .imp-p1,
-.imp-a5:target ~ .imp-paneles .imp-p1,
-.imp-a6:target ~ .imp-paneles .imp-p1 { display: none; }
-.imp-panel b, .imp-panel strong { color: var(--imp-perg); font-weight: 600; }
+.qin-panel.qin-p1 { display: block; }
+.qin-a2:target ~ .qin-paneles .qin-p2,
+.qin-a3:target ~ .qin-paneles .qin-p3,
+.qin-a4:target ~ .qin-paneles .qin-p4,
+.qin-a5:target ~ .qin-paneles .qin-p5,
+.qin-a6:target ~ .qin-paneles .qin-p6 { display: block; }
+.qin-a2:target ~ .qin-paneles .qin-p1,
+.qin-a3:target ~ .qin-paneles .qin-p1,
+.qin-a4:target ~ .qin-paneles .qin-p1,
+.qin-a5:target ~ .qin-paneles .qin-p1,
+.qin-a6:target ~ .qin-paneles .qin-p1 { display: none; }
+.qin-panel b, .qin-panel strong { color: var(--qin-perg); font-weight: 600; }
 
-@keyframes imp-aparecer { from { opacity: 0; } to { opacity: 1; } }
+@keyframes qin-aparecer { from { opacity: 0; } to { opacity: 1; } }
