@@ -1,0 +1,296 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Playfair+Display:ital@1&family=Source+Sans+3:wght@400;600&display=swap');
+
+/* =========================================================
+   LAS RELIQUIAS DE QIN SHI HUANG · tablilla por Hana Park
+   Misma estructura que El eco del imperio (clases imp-)
+   ========================================================= */
+.imp-tablilla {
+  --imp-jade: #244c43;
+  --imp-jade-cl: #8fb3a4;
+  --imp-cobre: #713c32;
+  --imp-cobre-cl: #b8644f;
+  --imp-perg: #e2d5b6;
+  --imp-texto: #d8cdb5;
+  --imp-texto2: #a39579;
+  --imp-linea: #536b60;
+  --imp-fondo1: #151b18;
+  --imp-fondo2: #1d2723;
+  --imp-img: url('https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/mision-qin@main/fondo-reliquias.jpg');
+
+  max-width: 560px;
+  overflow-anchor: none;
+  margin: 20px auto;
+  position: relative;
+  font-family: 'Source Sans 3', sans-serif !important;
+  color: var(--imp-texto);
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(36,76,67,.28) 0%, transparent 60%),
+    radial-gradient(ellipse at 50% 100%, rgba(113,60,50,.22) 0%, transparent 55%),
+    linear-gradient(180deg, rgba(21,27,24,.30) 0%, rgba(21,27,24,.58) 38%, rgba(21,27,24,.80) 100%),
+    var(--imp-img) center top / cover no-repeat,
+    var(--imp-fondo1);
+  border: 1px solid var(--imp-linea);
+  box-shadow:
+    0 0 0 5px var(--imp-fondo2),
+    0 0 0 6px var(--imp-jade),
+    0 0 0 9px var(--imp-fondo1),
+    0 0 0 10px var(--imp-cobre),
+    0 12px 32px rgba(0,0,0,.55);
+  padding: 40px 40px 32px;
+  box-sizing: border-box;
+}
+
+/* esquinas en greca (leiwen): una L con un cuadrito adentro, en las 4 esquinas */
+.imp-tablilla::before {
+  content: "";
+  position: absolute;
+  inset: 9px;
+  pointer-events: none;
+  z-index: 2;
+  --c: var(--imp-cobre-cl);
+  background:
+    /* arriba izq */
+    linear-gradient(var(--c),var(--c)) left 0 top 0 / 24px 2px,
+    linear-gradient(var(--c),var(--c)) left 0 top 0 / 2px 24px,
+    linear-gradient(var(--c),var(--c)) left 6px top 6px / 10px 2px,
+    linear-gradient(var(--c),var(--c)) left 6px top 6px / 2px 10px,
+    /* arriba der */
+    linear-gradient(var(--c),var(--c)) right 0 top 0 / 24px 2px,
+    linear-gradient(var(--c),var(--c)) right 0 top 0 / 2px 24px,
+    linear-gradient(var(--c),var(--c)) right 6px top 6px / 10px 2px,
+    linear-gradient(var(--c),var(--c)) right 6px top 6px / 2px 10px,
+    /* abajo izq */
+    linear-gradient(var(--c),var(--c)) left 0 bottom 0 / 24px 2px,
+    linear-gradient(var(--c),var(--c)) left 0 bottom 0 / 2px 24px,
+    linear-gradient(var(--c),var(--c)) left 6px bottom 6px / 10px 2px,
+    linear-gradient(var(--c),var(--c)) left 6px bottom 6px / 2px 10px,
+    /* abajo der */
+    linear-gradient(var(--c),var(--c)) right 0 bottom 0 / 24px 2px,
+    linear-gradient(var(--c),var(--c)) right 0 bottom 0 / 2px 24px,
+    linear-gradient(var(--c),var(--c)) right 6px bottom 6px / 10px 2px,
+    linear-gradient(var(--c),var(--c)) right 6px bottom 6px / 2px 10px;
+  background-repeat: no-repeat;
+  opacity: .85;
+}
+
+/* subtítulo como sello rojo */
+.imp-subtitulo {
+  display: table;
+  margin: 0 auto 10px;
+  font-family: 'Cinzel', serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--imp-perg);
+  background: var(--imp-cobre);
+  border: 1px solid var(--imp-cobre-cl);
+  outline: 1px solid var(--imp-cobre);
+  outline-offset: 2px;
+  padding: 4px 12px 4px 16px;
+}
+
+.imp-titulo {
+  text-align: center;
+  font-family: 'Cinzel', serif;
+  font-weight: 700;
+  font-size: 26px;
+  line-height: 1.25;
+  letter-spacing: 1.5px;
+  color: var(--imp-perg);
+  text-shadow: 0 0 14px rgba(143,179,164,.30);
+  margin: 4px 0 18px;
+}
+
+/* separador: línea jade, rombo de cobre con aro */
+.imp-separador {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 20px 0;
+}
+.imp-separador .imp-line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--imp-linea) 35%, var(--imp-linea) 65%, transparent);
+}
+.imp-separador .imp-icono {
+  margin: 0 12px;
+  width: 22px;
+  height: 22px;
+  line-height: 20px;
+  text-align: center;
+  font-size: 10px;
+  color: var(--imp-cobre-cl);
+  border: 1px solid var(--imp-linea);
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 3px var(--imp-fondo1), inset 0 0 0 4px var(--imp-jade);
+}
+
+.imp-cita {
+  text-align: center;
+  font-family: 'Playfair Display', serif !important;
+  font-style: italic;
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--imp-texto);
+  padding: 0 12px;
+}
+.imp-cita-autor {
+  display: block;
+  margin-top: 10px;
+  font-style: normal;
+  font-family: 'Cinzel', serif;
+  font-size: 10.5px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--imp-jade-cl);
+}
+
+.imp-texto {
+  font-size: 13.5px;
+  line-height: 1.75;
+  color: var(--imp-texto);
+  text-align: justify;
+}
+.imp-texto p { margin: 0 0 16px; }
+.imp-texto p:last-child { margin-bottom: 0; }
+.imp-texto b, .imp-texto strong { color: var(--imp-perg); font-weight: 600; }
+.imp-texto i, .imp-texto em { color: var(--imp-jade-cl); }
+
+.imp-datos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 12px;
+  margin-top: 6px;
+}
+.imp-dato {
+  font-family: 'Cinzel', serif;
+  font-size: 10.5px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--imp-texto2);
+  background: rgba(36,76,67,.25);
+  border: 1px solid var(--imp-linea);
+  border-left: 3px solid var(--imp-cobre-cl);
+  padding: 5px 12px;
+}
+.imp-dato b { color: var(--imp-perg); }
+
+.imp-firma {
+  text-align: center;
+  margin-top: 4px;
+  font-family: 'Cinzel', serif;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--imp-texto2);
+}
+.imp-firma a {
+  color: var(--imp-jade-cl);
+  text-decoration: none;
+  border-bottom: 1px solid var(--imp-cobre);
+}
+.imp-firma a:hover { color: var(--imp-perg); }
+
+/* ---------- Arreglos para el foro ---------- */
+.imp-tablilla *, .imp-tablilla *::before, .imp-tablilla *::after { box-sizing: border-box; }
+
+.imp-tablilla, .imp-tablilla div, .imp-tablilla span, .imp-tablilla p,
+.imp-tablilla b, .imp-tablilla i, .imp-tablilla strong, .imp-tablilla em,
+.imp-tablilla font, .imp-tablilla li {
+  font-family: 'Source Sans 3', sans-serif !important;
+}
+.imp-tablilla .imp-subtitulo, .imp-tablilla .imp-titulo, .imp-tablilla .imp-cita-autor,
+.imp-tablilla .imp-dato, .imp-tablilla .imp-dato b, .imp-tablilla .imp-firma,
+.imp-tablilla .imp-firma a, .imp-tablilla .imp-tab-label {
+  font-family: 'Cinzel', serif !important;
+}
+.imp-tablilla .imp-cita { font-family: 'Playfair Display', serif !important; }
+.imp-tablilla .imp-panel, .imp-tablilla .imp-panel * {
+  font-size: 13.5px !important;
+  line-height: 1.75 !important;
+}
+
+/* el foro convierte cada salto de línea en <br> */
+.imp-tablilla br { display: none; }
+.imp-tablilla .imp-panel br,
+.imp-tablilla .imp-cita br { display: inline; }
+
+/* anclas fijas: la página NO baja al tocar una pestaña */
+.imp-ancla {
+  position: fixed;
+  top: 0; left: 0;
+  width: 0; height: 0;
+  visibility: hidden;
+}
+
+/* ================= PESTAÑAS POR PJ ================= */
+.imp-tabs-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin: 4px 0 18px;
+}
+.imp-tablilla .imp-tab-label {
+  display: inline-block;
+  padding: 6px 13px;
+  border: 1px solid var(--imp-linea);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--imp-texto2) !important;
+  text-decoration: none !important;
+  cursor: pointer;
+  transition: color .25s ease, border-color .25s ease, background .25s ease;
+}
+.imp-tablilla .imp-tab-label:hover { color: var(--imp-perg) !important; border-color: var(--imp-jade-cl); }
+
+/* pestaña activa (PJ 1 por defecto) */
+.imp-tablilla .imp-l1,
+.imp-a1:target ~ .imp-tabs-nav .imp-l1,
+.imp-a2:target ~ .imp-tabs-nav .imp-l2,
+.imp-a3:target ~ .imp-tabs-nav .imp-l3,
+.imp-a4:target ~ .imp-tabs-nav .imp-l4,
+.imp-a5:target ~ .imp-tabs-nav .imp-l5,
+.imp-a6:target ~ .imp-tabs-nav .imp-l6 {
+  color: var(--imp-perg) !important;
+  background: var(--imp-jade);
+  border-color: var(--imp-jade-cl);
+  box-shadow: inset 0 -2px 0 var(--imp-cobre-cl);
+}
+.imp-ancla:target ~ .imp-tabs-nav .imp-l1 {
+  color: var(--imp-texto2) !important;
+  background: transparent;
+  border-color: var(--imp-linea);
+  box-shadow: none;
+}
+.imp-a1:target ~ .imp-tabs-nav .imp-l1 {
+  color: var(--imp-perg) !important;
+  background: var(--imp-jade);
+  border-color: var(--imp-jade-cl);
+  box-shadow: inset 0 -2px 0 var(--imp-cobre-cl);
+}
+
+.imp-panel {
+  display: none;
+  color: var(--imp-texto);
+  text-align: justify;
+  animation: imp-aparecer .4s ease;
+}
+.imp-panel.imp-p1 { display: block; }
+.imp-a2:target ~ .imp-paneles .imp-p2,
+.imp-a3:target ~ .imp-paneles .imp-p3,
+.imp-a4:target ~ .imp-paneles .imp-p4,
+.imp-a5:target ~ .imp-paneles .imp-p5,
+.imp-a6:target ~ .imp-paneles .imp-p6 { display: block; }
+.imp-a2:target ~ .imp-paneles .imp-p1,
+.imp-a3:target ~ .imp-paneles .imp-p1,
+.imp-a4:target ~ .imp-paneles .imp-p1,
+.imp-a5:target ~ .imp-paneles .imp-p1,
+.imp-a6:target ~ .imp-paneles .imp-p1 { display: none; }
+.imp-panel b, .imp-panel strong { color: var(--imp-perg); font-weight: 600; }
+
+@keyframes imp-aparecer { from { opacity: 0; } to { opacity: 1; } }
